@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://friendly-ganache-9a8aca.netlify.app/sitemap.xml
